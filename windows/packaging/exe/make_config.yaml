@@ -1,6 +1,13 @@
 script_template: inno_setup.iss
-app_id: 728B3532-C74B-4870-9068-BE70FE12A3E6
+# Keep this AppId unique to QuanClash. Reusing FlClash's AppId
+# (728B3532-C74B-4870-9068-BE70FE12A3E6) makes Inno Setup treat both products
+# as the same installation: it reuses FlClash's install folder, overwrites its
+# runtime files and replaces its uninstall entry.
+app_id: AFE4BF9C-C38F-4656-9EFE-7FF4BE80D1E5
 app_name: QuanClash
+# Pin the install directory explicitly so an upgrade can never land in another
+# product's folder, regardless of what Setup remembers from earlier installs.
+install_dir_name: '{autopf64}\QuanClash'
 publisher: JavayVeneno
 publisher_url: https://github.com/JavayVeneno/QuanClash
 display_name: QuanClash

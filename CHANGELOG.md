@@ -4,6 +4,12 @@ QuanClash is a modified version of [FlClash](https://github.com/chen08209/FlClas
 The upstream changelog up to v0.8.94 is preserved in the git history; this file
 records the changes made in this fork.
 
+## v0.1.1
+
+### Fixed
+
+- **Windows installer identity:** QuanClash now uses its own Inno Setup AppId and installs to `{autopf64}\QuanClash`, so installing it no longer reuses an existing FlClash directory, overwrites FlClash's runtime files, or replaces FlClash's uninstall entry.
+
 ## v0.1.0
 
 ### Added
